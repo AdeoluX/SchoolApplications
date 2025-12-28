@@ -1,0 +1,35 @@
+{
+  "name": "school-agency-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "scripts": {
+    "test": "jest --forceExit",
+    "test:watch": "jest --watch",
+    "start": "node start.js",
+    "start:local": "nodemon src/start.js",
+    "dev": "nodemon start.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/register": "^7.16.5",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.8.0",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "express-fileupload": "^1.5.2",
+    "http-status": "^1.5.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^6.8.0",
+    "serverless-http": "^2.7.0"
+  },
+  "devDependencies": {
+    "jest": "^27.3.0",
+    "supertest": "^6.1.6"
+  }
+}
